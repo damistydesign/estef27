@@ -1,0 +1,27 @@
+.barra{position:fixed;left:0;right:0;height:0;background:#000;z-index:6;transition:height 1s}
+.arriba{top:0}.abajo{bottom:0}
+body.cine .barra{height:7svh}
+#pelicula{position:fixed;left:1rem;bottom:calc(1rem + env(safe-area-inset-bottom,0px));z-index:10;background:var(--negro);border:1px solid var(--gris);padding:.5rem .8rem;font:.75rem "Space Mono",monospace;cursor:pointer}
+.numeros .fijo{align-items:center;text-align:center}
+.numeros strong{font:400 clamp(6rem,36vw,18rem)/1 Anton,Impact,sans-serif;text-shadow:0 0 calc(var(--p)*60px) #eaeaea66;scale:calc(.7 + var(--p)*.4)}
+.numeros .luego,.numeros strong.luego{opacity:clamp(0,calc((var(--p) - .5)*5),1)}
+.numeros strong.luego{font-size:clamp(4rem,22vw,11rem);color:var(--medio)}
+.pruebas .fijo,.galeria .fijo{align-items:center}
+.pruebas h2{position:absolute;font-size:clamp(6rem,38vw,20rem);color:var(--gris);translate:0 calc((.5 - var(--p))*40vh)}
+.pruebas figure{position:relative;height:70svh;aspect-ratio:720/1205;max-width:88vw;overflow:hidden;box-shadow:0 40px 90px #000;
+  transform:perspective(900px) rotateY(calc((.45 - min(var(--p),.45))*90deg)) rotateX(calc((.45 - min(var(--p),.45))*30deg))}
+.pruebas img{width:100%;height:100%;object-fit:cover;transform-origin:50% 90%;scale:calc(1 + clamp(0,calc((var(--p) - .5)*2),.6))}
+.pruebas .luego{position:relative;background:var(--negro);padding:.5rem 1rem;margin-top:1rem;opacity:clamp(0,calc((var(--p) - .65)*6),1)}
+.buendia{min-height:100svh;display:grid;place-items:center;padding:3rem 8vw}
+.buendia img{width:min(100%,420px);rotate:14deg;scale:.4;opacity:0;transition:1.4s cubic-bezier(.2,1.3,.3,1)}
+.buendia.visto img{rotate:-4deg;scale:1;opacity:1}
+.galeria{height:420vh}
+.galeria h2{position:absolute;top:9svh;font-size:clamp(3rem,16vw,9rem);z-index:1;mix-blend-mode:difference}
+.rollo{position:relative;width:min(84vw,48svh);height:66svh;perspective:1000px}
+.rollo img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;
+  --d:calc(var(--p)*2.3 - var(--n));opacity:clamp(0,calc(1.6 - max(var(--d),calc(var(--d)*-1))*1.6),1);
+  transform:translate3d(0,0,calc(var(--d)*350px)) rotate(calc(var(--d)*7deg));filter:grayscale(clamp(0,calc(max(var(--d),calc(var(--d)*-1))*2),1))}
+.rollo img:nth-child(1){--n:0}.rollo img:nth-child(2){--n:1}.rollo img:nth-child(3){--n:2}
+.firma{display:block;width:min(60vw,260px);margin:18svh auto 0;opacity:0;filter:blur(20px);transition:3s}
+.firma.visto{opacity:1;filter:none}
+@media (prefers-reduced-motion:reduce){.rollo{height:auto}.rollo img{position:static;opacity:1;transform:none;filter:none;margin-bottom:1rem}.buendia img,.firma{opacity:1;scale:1;rotate:0deg;filter:none}.pruebas figure{transform:none}}

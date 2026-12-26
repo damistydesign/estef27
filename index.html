@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Estefanía — 27</title>
+<meta name="claude:search" content="Experiencia interactiva de cumpleaños en español, oscura y por capítulos. Se recorre con scroll, con tipografía gigante, música como referencia, sonido opcional y un mensaje final.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Sans:wght@400;500&family=Space+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<link rel="stylesheet" href="css/extras.css">
+</head>
+<body>
+<canvas id="polvo" aria-hidden="true"></canvas>
+<div id="grano" aria-hidden="true"></div>
+<div id="corte" aria-hidden="true"></div>
+<button id="sonido" aria-pressed="false">sonido: no</button>
+<div class="barra arriba" aria-hidden="true"></div><div class="barra abajo" aria-hidden="true"></div>
+<button id="pelicula" aria-pressed="false">▶ película</button>
+<div id="avance" aria-hidden="true"></div>
+
+<main>
+  <section class="intro escena" data-nombre="intro">
+    <p class="fecha">26.12.1999</p>
+    <h1 data-letras>ESTEFANÍA.</h1>
+    <p class="anios">27 años</p>
+    <button id="empezar">Tocá para vivirlo</button>
+    <a href="#protagonista" class="mudo">o bajá en silencio</a>
+  </section>
+
+  <section id="protagonista" class="tramo protagonista escena">
+    <div class="fijo">
+      <div class="numero" aria-label="27">27</div>
+      <h2 class="rol">La<br>protagonista</h2>
+      <p class="nacio">Nació un 26 de diciembre.<br>Un día después de Navidad, por si el mundo pensaba descansar.</p>
+      <div class="cinta" aria-hidden="true"><span>ESTEFI ESTEFANÍA ESTEFI ESTEFANÍA ESTEFI ESTEFANÍA</span></div>
+    </div>
+  </section>
+
+  <section class="tramo numeros escena" data-musica="intro"><div class="fijo">
+<p>Desde aquel 26 de diciembre pasaron</p><strong data-contar="9862">9862</strong><p>días de vos.</p>
+<p class="luego">Y desde que apareciste en mi vida, más de</p><strong class="luego" data-contar="1100">1100</strong>
+</div></section>
+<section class="musica escena">
+    <h2 class="titulo">Lo que<br>suena en<br>tu mundo</h2>
+    <div id="artistas"></div>
+  </section>
+
+  <section class="tema escena">
+    <div class="disco" data-inclina aria-hidden="true"><i></i></div>
+    <p>Y después está el nuestro.</p>
+    <h2 data-letras>A POR TODO</h2>
+    <p class="quien">YSY A</p>
+    <nav id="enlaces" aria-label="Escuchar la canción"></nav>
+  </section>
+
+  <section class="tramo tiempo escena">
+    <div class="fijo">
+      <p class="mes" id="mes">ENE</p>
+      <p class="anio" id="anio">2023</p>
+      <div class="lineas" aria-hidden="true"><b></b><b></b></div>
+      <p class="relato">A fines de noviembre, dos personas que no se conocían empezaron a formar parte de la vida de la otra.</p>
+    </div>
+  </section>
+
+  <section class="tramo pruebas escena" data-musica="recuerdo"><div class="fijo">
+<h2>Hay<br>pruebas</h2><figure><img src="img/chat.jpg" alt="Captura de un chat con Stefaniia donde aparece la palabra random"></figure>
+<p class="luego">Ahí estaba: “random que conocí en un sitio”.</p></div></section>
+<section class="tramo frase escena">
+    <div class="fijo">
+      <p class="antes">Algo que te dije cuando recién nos conocíamos</p>
+      <blockquote id="frase">Sos la mejor random de internet que conocí</blockquote>
+    </div>
+  </section>
+
+  <section class="buendia escena" data-musica="recuerdo"><img src="img/buendia.jpg" loading="lazy" alt="Imagen de buenos días: espero que tu día sea hermoso y lleno de felicidad"></section>
+<section class="tramo galeria escena" data-musica="fotos"><div class="fijo"><h2>Las dos</h2><div class="rollo">
+<img src="img/ella.jpg" alt="Estefi"><img src="img/dos.jpg" alt="Estefi y la peque juntas"><img src="img/peque.jpg" alt="La peque sonriendo con un moño rosa">
+</div></div></section>
+<section class="final escena">
+    <div id="mensaje">
+      <p>Sé que nada de esto va a hacer remediar lo que hice, pero al menos quería darte un último regalo de cumpleaños, sé que te cagué el anterior, pero estuve días haciendo esto. Por más que ya no me ames, yo sí te sigo amando. Feliz cumpleaños, Estefi.</p>
+      <p>Gracias por dejarme conocer a las dos mejores mujeres del mundo, vos y Vicky.</p>
+    </div>
+    <img class="firma" src="img/corazon.jpg" loading="lazy" alt="Un corazón hecho con las manos">
+    <div class="vela" aria-hidden="true"></div>
+  </section>
+</main>
+
+<script src="js/contenido.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/app.js"></script>
+<script src="js/extras.js"></script>
+</body>
+</html>
