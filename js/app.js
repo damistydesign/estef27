@@ -89,18 +89,38 @@
   }, { passive: true });
 
   // Sonido
+
+  // Sonido
   const boton = $("#sonido");
+
   const sonar = si => {
     const on = Sonido.poner(si);
+
     boton.textContent = `sonido: ${on ? "sí" : "no"}`;
     boton.setAttribute("aria-pressed", on);
+
+    return on;
   };
+
+  // Estado visual inicial
+  boton.textContent = "sonido: sí";
+  boton.setAttribute("aria-pressed", "true");
+
+  // Activar o desactivar manualmente
   boton.onclick = () => sonar(!Sonido.activo);
+
+  // Activar música al comenzar la experiencia
   $("#empezar").onclick = () => {
-    sonar(true); Sonido.corte();
+    sonar(true);
+    Sonido.corte();
     $("#protagonista").scrollIntoView();
   };
-  $$("[data-inclina], #enlaces a").forEach(el => el.addEventListener("pointerdown", () => Sonido.toque()));
+
+  // Efectos de interacción
+  $$("[data-inclina], #enlaces a").forEach(el =>
+    el.addEventListener("pointerdown", () => Sonido.toque())
+  );
+
 
   // Polvo en profundidad
   const lienzo = $("#polvo"), c = lienzo.getContext("2d");
